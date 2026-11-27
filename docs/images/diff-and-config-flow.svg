@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" role="img" aria-label="mcpprobe Contract Diff and Config Security Audit Flows">
+  <defs>
+    <linearGradient id="flowBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b" />
+    </marker>
+  </defs>
+
+  <rect width="960" height="270" rx="14" fill="url(#flowBg)" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Top Row: Contract Diff -->
+  <text x="28" y="34" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">PR Breaking-Change Guard (snapshot &#x2192; diff) &amp; Config Security Audit</text>
+
+  <rect x="28" y="52" width="185" height="84" rx="9" fill="#161b22" stroke="#30363d" />
+  <text x="42" y="75" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">mcpprobe snapshot</text>
+  <text x="42" y="95" fill="#e6edf3" font-family="ui-sans-serif, sans-serif" font-size="11.5">Capture Baseline Contract</text>
+  <text x="42" y="114" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">--out baseline.json</text>
+
+  <line x1="213" y1="94" x2="245" y2="94" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrBlue)" />
+
+  <rect x="249" y="52" width="215" height="84" rx="9" fill="#161b22" stroke="#30363d" />
+  <text x="263" y="75" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">mcpprobe diff</text>
+  <text x="263" y="95" fill="#e6edf3" font-family="ui-sans-serif, sans-serif" font-size="11.5">Compare PR vs. Baseline</text>
+  <text x="263" y="114" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">diff baseline.json -- cmd</text>
+
+  <line x1="464" y1="94" x2="496" y2="94" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrBlue)" />
+
+  <rect x="500" y="52" width="432" height="84" rx="9" fill="#161b22" stroke="#f43f5e" stroke-width="1.2" />
+  <text x="514" y="75" fill="#fb7185" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">BREAKING CHANGES DETECTED (Exit 1)</text>
+  <text x="514" y="96" fill="#e6edf3" font-family="ui-monospace, monospace" font-size="10.5">&#x2022; tool-removed  &#x2022; required-param-added  &#x2022; param-type-changed</text>
+  <text x="514" y="114" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10.5">&#x2022; enum-narrowed &#x2022; annotation-weakened &#x2022; resource/prompt-removed</text>
+
+  <!-- Bottom Row: Config Audit -->
+  <rect x="28" y="160" width="245" height="86" rx="9" fill="#161b22" stroke="#30363d" />
+  <text x="42" y="183" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">mcpprobe audit-config</text>
+  <text x="42" y="203" fill="#e6edf3" font-family="ui-sans-serif, sans-serif" font-size="11.5">Scan .mcp.json / .cursor/mcp.json</text>
+  <text x="42" y="222" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Optional --live probes all servers</text>
+
+  <line x1="273" y1="203" x2="305" y2="203" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrAmber)" />
+
+  <rect x="309" y="160" width="623" height="86" rx="9" fill="#161b22" stroke="#30363d" />
+  <text x="323" y="183" fill="#e6edf3" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="700">Static Config Security &amp; Reliability Checks</text>
+  <text x="323" y="204" fill="#fb7185" font-family="ui-monospace, monospace" font-size="10.5">[CRITICAL] Hardcoded tokens in env/args (ghp_, sk-, AKIA, AIza, xoxb-)</text>
+  <text x="323" y="222" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="10.5">[HIGH/MED] Unpinned npx -y  |  Shell wrappers  |  http:// remote  |  Missing local script</text>
+</svg>
